@@ -1,0 +1,17 @@
+{
+  "claim": "canonry Unbrowse SEO client verified live (SERP + autocomplete + null volume) against local unbrowse-node",
+  "test": [
+    "bun",
+    ".contracts/regressions/check_live_e2e.ts"
+  ],
+  "on": [
+    "contract.tick"
+  ],
+  "role": "execution",
+  "against": "81b5268f",
+  "qualified": {
+    "at": "2026-12-06T15:09:17.604901+00:00",
+    "by": "pre-work",
+    "exit": 1
+  }
+}

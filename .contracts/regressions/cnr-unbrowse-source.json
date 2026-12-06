@@ -1,0 +1,17 @@
+{
+  "claim": "api.dataforseo.com removed across canonry; mutual-auth Unbrowse SEO client added",
+  "test": [
+    "python3.12",
+    ".contracts/regressions/check_unbrowse_only.py"
+  ],
+  "inputs": [
+    "packages/integration-dataforseo/src/**"
+  ],
+  "role": "source",
+  "against": "81b5268f",
+  "qualified": {
+    "at": "2026-12-06T15:09:16.696811+00:00",
+    "by": "pre-work",
+    "exit": 1
+  }
+}

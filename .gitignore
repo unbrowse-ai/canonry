@@ -27,3 +27,6 @@ package-lock.json
 
 # npm pack output — a release tarball is never source
 *.tgz
+
+# Local /drive contract run logs
+.contract-runs/
