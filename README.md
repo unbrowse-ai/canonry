@@ -1,4 +1,7 @@
-<h1 align="center">
+<h1 align="center"> (Unbrowse-Only Fork)
+
+> **Unbrowse-only SEO:** Replaces paid `api.dataforseo.com` HTTP calls in `packages/integration-dataforseo` with a zero-dependency mutual-auth **Unbrowse** client (`unbrowse-sign.ts` + `unbrowse.ts`) targeting a local Unbrowse node (`UNBROWSE_NODE`, default `http://127.0.0.1:7788`, `$0.00` local cost). Proprietary search volume, CPC, competition, and keyword difficulty are returned as `null` (unmeasured) rather than fabricated.
+
   <a href="https://canonry.ai"><img src="https://raw.githubusercontent.com/Canonry/canonry/main/apps/web/public/apple-touch-icon.png" alt="Canonry" width="64" valign="middle" /></a> Canonry
 </h1>
 
